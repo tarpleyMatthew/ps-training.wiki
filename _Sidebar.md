@@ -1,1 +1,1 @@
-Getting Started
+This is a sidebar
